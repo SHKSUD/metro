@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nearest Metro Station to Wazirpur Industrial Area — Quick guide</title>
+  <meta name="description" content="Find the nearest metro to Wazirpur Industrial Area with walking cues, best exit, fare estimates and FAQs." />
+  <link rel="canonical" href="https://example.com/guides/wazirpur-industrial-area" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>:focus{outline:3px solid #2563eb;outline-offset:2px}.content-max{max-width:820px;margin:0 auto}</style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+  <main class="content-max px-4 py-6">
+    <header class="bg-white p-4 rounded shadow">
+      <h1 class="text-xl font-bold">Nearest Metro Station to Wazirpur Industrial Area</h1>
+      <p class="mt-2 text-lg font-semibold">Wazirpur (Green Line) or Model Town (Yellow Line) depending on sector — ~0.5–2.0 km; best exit: Industrial area side</p>
+      <p class="mt-1 text-sm text-gray-600">Local mapping estimate; last updated: 2025-12-01</p>
+    </header>
+
+    <section class="mt-4 bg-white p-4 rounded shadow">
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-sm">
+        <div class="bg-gray-50 p-2 rounded"><strong>Line</strong><div>Green / Yellow (depending on sector)</div></div>
+        <div class="bg-gray-50 p-2 rounded"><strong>Best exit</strong><div>Industrial area / service road side</div></div>
+        <div class="bg-gray-50 p-2 rounded"><strong>Travel time</strong><div>5–20 min by auto depending on exact location</div></div>
+        <div class="bg-gray-50 p-2 rounded"><strong>Visitor tip</strong><div>Specify factory/office name to driver</div></div>
+      </div>
+
+      <div class="mt-4">
+        <a class="text-indigo-600 underline" href="https://www.google.com/maps/search/Wazirpur+Industrial+Area" target="_blank" rel="noopener noreferrer">Open Wazirpur Industrial Area on Google Maps</a>
+      </div>
+
+      <div class="mt-4">
+        <h3 class="font-semibold">Getting there</h3>
+        <ol class="list-decimal list-inside text-sm mt-2">
+          <li>Identify the exact sector or factory address.</li>
+          <li>Use the nearest Green Line or Yellow Line station and take an auto/cab.</li>
+          <li>Industrial roads can be narrow; allow extra time for deliveries.</li>
+        </ol>
+      </div>
+
+      <div class="mt-6 bg-white p-3 rounded border">
+        <h3 class="font-semibold">Fare estimator</h3>
+        <div class="mt-2 flex gap-2 items-center">
+          <select id="mode-waz" class="border px-2 py-1 text-sm"><option value="auto">Auto</option><option value="cab">App Cab</option></select>
+          <input id="distance-waz" type="number" value="1.2" step="0.1" class="border px-2 py-1 w-24 text-sm" />
+          <button id="calc-waz" class="bg-indigo-600 text-white px-3 py-1 rounded text-sm">Estimate</button>
+        </div>
+        <p id="fareResult-waz" class="mt-2 text-sm">Estimated fare: <strong>₹40–₹120</strong></p>
+      </div>
+
+      <div class="mt-4">
+        <h3 class="font-semibold">Accessibility</h3>
+        <ul class="text-sm mt-2">
+          <li>Industrial roads may be uneven; use autos for last-mile access.</li>
+          <li>Large vehicles and loading activity common during business hours.</li>
+        </ul>
+      </div>
+
+      <div class="mt-4">
+        <h3 class="font-semibold">FAQs</h3>
+        <div id="faq-waz" class="mt-2 space-y-2 text-sm">
+          <div class="bg-gray-50 rounded"><button class="w-full text-left px-3 py-2 flex justify-between" aria-expanded="false">Which metro is closest?<span>Show</span></button><div class="px-3 py-2 hidden">Depends on sector: Wazirpur (Green Line) or Model Town (Yellow Line).</div></div>
+          <div class="bg-gray-50 rounded"><button class="w-full text-left px-3 py-2 flex justify-between" aria-expanded="false">Best way to reach a factory?<span>Show</span></button><div class="px-3 py-2 hidden">Take an auto/cab from the nearest station and confirm the gate name with the driver.</div></div>
+          <div class="bg-gray-50 rounded"><button class="w-full text-left px-3 py-2 flex justify-between" aria-expanded="false">Are heavy vehicles allowed?<span>Show</span></button><div class="px-3 py-2 hidden">Yes, but check local timings and loading zones for deliveries.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="mt-6 text-sm text-gray-600">Local mapping estimate; last updated: 2025-12-01.</footer>
+  </main>
+
+  <script>
+    function estimateFare(mode, km){ km=Number(km)||0; if(mode==='auto'){var base=30,per=12; return '₹'+Math.max(base,Math.round(base+Math.max(0,km-1)*per));} var baseC=70,perC=22; return '₹'+Math.max(baseC,Math.round(baseC+km*perC)); }
+    document.getElementById('calc-waz').addEventListener('click', function(){ var fare=estimateFare(document.getElementById('mode-waz').value, document.getElementById('distance-waz').value); document.getElementById('fareResult-waz').innerHTML='Estimated fare: <strong>'+fare+'</strong>'; });
+    document.querySelectorAll('#faq-waz > div').forEach(function(item){ var btn=item.querySelector('button'), label=btn.querySelector('span'), answer=btn.nextElementSibling; btn.addEventListener('click', function(){ var expanded=btn.getAttribute('aria-expanded')==='true'; btn.setAttribute('aria-expanded', String(!expanded)); if(label) label.textContent = expanded?'Show':'Hide'; answer.classList.toggle('hidden'); }); });
+  </script>
+</body>
+</html>

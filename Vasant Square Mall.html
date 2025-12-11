@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nearest Metro Station to Vasant Square Mall — Quick guide</title>
+  <meta name="description" content="Find the nearest metro to Vasant Square Mall with walking cues, best exit, fare estimates and FAQs." />
+  <link rel="canonical" href="https://example.com/guides/vasant-square-mall" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>:focus{outline:3px solid #2563eb;outline-offset:2px}.content-max{max-width:820px;margin:0 auto}</style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+  <main class="content-max px-4 py-6">
+    <header class="bg-white p-4 rounded shadow">
+      <h1 class="text-xl font-bold">Nearest Metro Station to Vasant Square Mall</h1>
+      <p class="mt-2 text-lg font-semibold">Chhatarpur (Yellow Line) — ~3.0–4.0 km; ~10–20 min by auto; best exit: MG Road/Chhatarpur side</p>
+      <p class="mt-1 text-sm text-gray-600">Local mapping estimate; last updated: 2025-12-01</p>
+    </header>
+
+    <section class="mt-4 bg-white p-4 rounded shadow">
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-sm">
+        <div class="bg-gray-50 p-2 rounded"><strong>Type</strong><div>Mall</div></div>
+        <div class="bg-gray-50 p-2 rounded"><strong>Area</strong><div>Vasant Kunj</div></div>
+        <div class="bg-gray-50 p-2 rounded"><strong>Focus</strong><div>Shopping</div></div>
+        <div class="bg-gray-50 p-2 rounded"><strong>Visitor tip</strong><div>Use designated drop-off and parking</div></div>
+      </div>
+
+      <div class="mt-4">
+        <a class="text-indigo-600 underline" href="https://www.google.com/maps/dir/Chhatarpur+Metro+Station/Vasant+Square+Mall" target="_blank" rel="noopener noreferrer">Open directions in Google Maps (Chhatarpur → Vasant Square Mall)</a>
+      </div>
+
+      <div class="mt-4">
+        <h3 class="font-semibold">Getting there</h3>
+        <ol class="list-decimal list-inside text-sm mt-2">
+          <li>Exit Chhatarpur and hire an auto or cab for the 10–20 minute ride.</li>
+          <li>Follow mall signage to visitor parking and main entrance.</li>
+          <li>Peak weekends can be busy; arrive early for events.</li>
+        </ol>
+      </div>
+
+      <div class="mt-6 bg-white p-3 rounded border">
+        <h3 class="font-semibold">Fare estimator</h3>
+        <div class="mt-2 flex gap-2 items-center">
+          <select id="mode-vs2" class="border px-2 py-1 text-sm"><option value="auto">Auto</option><option value="cab">App Cab</option><option value="walk">Walk</option></select>
+          <input id="distance-vs2" type="number" value="3.5" step="0.1" class="border px-2 py-1 w-24 text-sm" />
+          <button id="calc-vs2" class="bg-indigo-600 text-white px-3 py-1 rounded text-sm">Estimate</button>
+        </div>
+        <p id="fareResult-vs2" class="mt-2 text-sm">Estimated fare: <strong>₹120–₹220</strong></p>
+      </div>
+
+      <div class="mt-4">
+        <h3 class="font-semibold">Accessibility</h3>
+        <ul class="text-sm mt-2">
+          <li>Mall has elevators, ramps, and accessible parking.</li>
+          <li>Chhatarpur station has lifts; last-mile by auto recommended for accessibility.</li>
+        </ul>
+      </div>
+
+      <div class="mt-4">
+        <h3 class="font-semibold">FAQs</h3>
+        <div id="faq-vs2" class="mt-2 space-y-2 text-sm">
+          <div class="bg-gray-50 rounded"><button class="w-full text-left px-3 py-2 flex justify-between" aria-expanded="false">Which metro is nearest?<span>Show</span></button><div class="px-3 py-2 hidden">Chhatarpur Metro Station (Yellow Line).</div></div>
+          <div class="bg-gray-50 rounded"><button class="w-full text-left px-3 py-2 flex justify-between" aria-expanded="false">Is parking available?<span>Show</span></button><div class="px-3 py-2 hidden">Yes, follow mall parking signage for visitor parking.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="mt-6 text-sm text-gray-600">Local mapping estimate; last updated: 2025-12-01.</footer>
+  </main>
+
+  <script>
+    function estimateFare(mode, km){ km=Number(km)||0; if(mode==='walk') return '₹0'; if(mode==='auto'){var base=50,per=13; return '₹'+Math.max(base,Math.round(base+Math.max(0,km-1)*per));} var baseC=80,perC=22; return '₹'+Math.max(baseC,Math.round(baseC+km*perC)); }
+    document.getElementById('calc-vs2').addEventListener('click', function(){ var fare=estimateFare(document.getElementById('mode-vs2').value, document.getElementById('distance-vs2').value); document.getElementById('fareResult-vs2').innerHTML='Estimated fare: <strong>'+fare+'</strong>'; });
+    document.querySelectorAll('#faq-vs2 > div').forEach(function(item){ var btn=item.querySelector('button'); var label=btn.querySelector('span'); var answer=btn.nextElementSibling; btn.addEventListener('click', function(){ var expanded=btn.getAttribute('aria-expanded')==='true'; btn.setAttribute('aria-expanded', String(!expanded)); label.textContent=expanded?'Show':'Hide'; answer.classList.toggle('hidden'); }); });
+  </script>
+</body>
+</html>

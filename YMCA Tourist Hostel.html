@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nearest Metro Station to YMCA Tourist Hostel — Quick guide</title>
+  <meta name="description" content="Find the nearest metro to YMCA Tourist Hostel, Connaught Place, with walking cues, best exit, fare estimates and FAQs." />
+  <link rel="canonical" href="https://example.com/guides/ymca-tourist-hostel" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>:focus{outline:3px solid #2563eb;outline-offset:2px}.content-max{max-width:820px;margin:0 auto}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}</style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+  <main class="content-max px-4 py-6">
+    <header class="bg-white p-4 rounded shadow">
+      <h1 class="text-xl font-bold">Nearest Metro Station to YMCA Tourist Hostel</h1>
+      <p class="mt-2 text-lg font-semibold">Patel Chowk (Yellow Line) — ~0.4–0.7 km; ~6–10 min walk; best exit: Ashoka Road side</p>
+      <p class="mt-1 text-sm text-gray-600">Verified via local mapping; last updated: 2025-11-30</p>
+    </header>
+
+    <section class="mt-4 bg-white p-4 rounded shadow">
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-sm">
+        <div class="bg-gray-50 p-2 rounded"><strong>Line</strong><div>Yellow Line</div></div>
+        <div class="bg-gray-50 p-2 rounded"><strong>Best exit</strong><div>Ashoka Road side</div></div>
+        <div class="bg-gray-50 p-2 rounded"><strong>Walk time</strong><div>6–10 min</div></div>
+        <div class="bg-gray-50 p-2 rounded"><strong>Visitor tip</strong><div>Hostel is near Connaught Place; signage is clear</div></div>
+      </div>
+
+      <div class="mt-4">
+        <a class="text-indigo-600 underline" href="https://www.google.com/maps/dir/Patel+Chowk+Metro+Station/YMCA+Tourist+Hostel+Delhi" target="_blank" rel="noopener noreferrer">Open directions in Google Maps (Patel Chowk → YMCA Tourist Hostel)</a>
+      </div>
+
+      <div class="mt-4">
+        <h3 class="font-semibold">Walking cues</h3>
+        <ol class="list-decimal list-inside text-sm mt-2">
+          <li>Exit Patel Chowk station toward Ashoka Road.</li>
+          <li>Walk straight along Ashoka Road; hostel signage is visible.</li>
+          <li>Cross carefully at intersections; traffic can be moderate.</li>
+        </ol>
+      </div>
+
+      <div class="mt-6 bg-white p-3 rounded border">
+        <h3 class="font-semibold">Fare estimator</h3>
+        <div class="mt-2 flex gap-2 items-center">
+          <select id="mode-ymca" class="border px-2 py-1 text-sm"><option value="walk">Walk</option><option value="auto">Auto</option><option value="cab">App Cab</option></select>
+          <input id="distance-ymca" type="number" value="0.5" step="0.1" class="border px-2 py-1 w-24 text-sm" />
+          <button id="calc-ymca" class="bg-indigo-600 text-white px-3 py-1 rounded text-sm">Estimate</button>
+        </div>
+        <p id="fareResult-ymca" class="mt-2 text-sm">Estimated fare: <strong>₹20–₹50</strong></p>
+      </div>
+
+      <div class="mt-4">
+        <h3 class="font-semibold">Accessibility</h3>
+        <ul class="text-sm mt-2">
+          <li>Station has lifts and escalators.</li>
+          <li>Footpaths are level; watch for traffic near Connaught Place.</li>
+        </ul>
+      </div>
+
+      <div class="mt-4">
+        <h3 class="font-semibold">FAQs</h3>
+        <div id="faq-ymca" class="mt-2 space-y-2 text-sm">
+          <div class="bg-gray-50 rounded"><button class="w-full text-left px-3 py-2 flex justify-between" aria-expanded="false">Which is the nearest metro station?<span>Show</span></button><div class="px-3 py-2 hidden">Patel Chowk Metro Station (Yellow Line).</div></div>
+          <div class="bg-gray-50 rounded"><button class="w-full text-left px-3 py-2 flex justify-between" aria-expanded="false">How long is the walk?<span>Show</span></button><div class="px-3 py-2 hidden">About 6–10 minutes.</div></div>
+          <div class="bg-gray-50 rounded"><button class="w-full text-left px-3 py-2 flex justify-between" aria-expanded="false">Which exit is best?<span>Show</span></button><div class="px-3 py-2 hidden">Use Ashoka Road side exit.</div></div>
+        </div>
+      </div>
+    </section>
+    <footer class="mt-6 text-sm text-gray-600">Verified via local mapping; last updated: 2025-11-30.</footer>
+  </main>
+
+  <script>
+    function estimateFare(mode, km){
+      km = Number(km)||0;
+      if(mode==='walk') return '₹0';
+      if(mode==='auto'){var base=30,per=12; return '₹'+Math.max(base,Math.round(base+(km-1)*per));}
+      var baseC=60,perC=20;
+      return '₹'+Math.max(baseC,Math.round(baseC+km*perC));
+    }
+
+    document.getElementById('calc-ymca').addEventListener('click', function(){
+      var fare = estimateFare(
+        document.getElementById('mode-ymca').value,
+        document.getElementById('distance-ymca').value
+      );
+      document.getElementById('fareResult-ymca').innerHTML = 'Estimated fare: <strong>'+fare+'</strong>';
+    });
+
+    document.querySelectorAll('#faq-ymca > div').forEach(function(item){
+      var btn = item.querySelector('button');
+      var label = btn.querySelector('span');
+      var answer = btn.nextElementSibling;
+      btn.addEventListener('click', function(){
+        var expanded = btn.getAttribute('aria-expanded') === 'true';
+        btn.setAttribute('aria-expanded', String(!expanded));
+        label.textContent = expanded ? 'Show' : 'Hide';
+        answer.classList.toggle('hidden');
+      });
+    });
+  </script>
+</body>
+</html>

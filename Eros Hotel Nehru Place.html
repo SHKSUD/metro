@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nearest Metro Station to Eros Hotel Nehru Place — Quick guide</title>
+  <meta name="description" content="Nearest metro to Eros Hotel (Nehru Place) with arrival cues, parking and FAQs." />
+  <link rel="canonical" href="https://example.com/guides/eros-hotel-nehru-place" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>.content-max{max-width:820px;margin:0 auto} :focus{outline:3px solid #2563eb;outline-offset:2px}</style>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"Which metro station is nearest to Eros Hotel Nehru Place?","acceptedAnswer":{"@type":"Answer","text":"Nehru Place Metro Station — short walk or auto to Eros Hotel and surrounding business district."}},
+    {"@type":"Question","name":"Is parking available?","acceptedAnswer":{"@type":"Answer","text":"Yes — paid parking and valet services may be available; confirm with the hotel."}},
+    {"@type":"Question","name":"Is the area business-friendly?","acceptedAnswer":{"@type":"Answer","text":"Yes — Nehru Place is a major IT and business hub with many offices and services."}}
+  ]}
+  </script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+  <main class="content-max px-4 py-6">
+    <header class="bg-white p-4 rounded shadow">
+      <h1 class="text-xl font-bold">Nearest Metro Station to Eros Hotel (Nehru Place)</h1>
+      <p class="mt-2 text-lg font-semibold">Nearest access: Nehru Place Metro Station — short walk or auto to the hotel; business district access</p>
+      <p class="mt-1 text-sm text-gray-600">Verified via local mapping; last updated: 2025-11-29</p>
+    </header>
+
+    <section class="mt-4 bg-white p-4 rounded shadow">
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-sm">
+        <div class="bg-gray-50 p-2 rounded"><strong>Nearest metro</strong><div>Nehru Place</div></div>
+        <div class="bg-gray-50 p-2 rounded"><strong>Business hub</strong><div>IT & offices nearby</div></div>
+        <div class="bg-gray-50 p-2 rounded"><strong>Walk/ride</strong><div>Short walk or auto</div></div>
+        <div class="bg-gray-50 p-2 rounded"><strong>Tip</strong><div>Allow extra time during peak office hours</div></div>
+      </div>
+
+      <div class="mt-4"><a class="text-indigo-600 underline" href="https://www.google.com/maps/dir/Nehru+Place+Metro+Station/Eros+Hotel+Nehru+Place" target="_blank" rel="noopener noreferrer">Open directions in Google Maps</a></div>
+
+      <div class="mt-4">
+        <h3 class="font-semibold">Arrival cues</h3>
+        <ol class="list-decimal list-inside text-sm mt-2">
+          <li>From Nehru Place station, walk or take a short auto to the hotel entrance; check traffic during office rush hours.</li>
+          <li>For meetings, confirm room locations and nearby office access with the concierge.</li>
+          <li>Use hotel services for printing, meeting rooms and business support.</li>
+        </ol>
+      </div>
+
+      <div class="mt-6 bg-white p-3 rounded border">
+        <h3 class="font-semibold">Fare estimator</h3>
+        <div class="mt-2 flex gap-2 items-center">
+          <select id="mode-eros" class="border px-2 py-1 text-sm"><option value="walk">Walk</option><option value="auto">Auto</option></select>
+          <input id="distance-eros" type="number" value="0.6" step="0.1" class="border px-2 py-1 w-24 text-sm" />
+          <button id="calc-eros" class="bg-indigo-600 text-white px-3 py-1 rounded text-sm">Estimate</button>
+        </div>
+        <p id="fareResult-eros" class="mt-2 text-sm">Estimated fare: <strong>₹0–₹40</strong></p>
+        <a href="#" data-affiliate-placeholder="hotel_aff" class="inline-block mt-2 bg-amber-500 text-white px-3 py-1 rounded text-sm">Book Eros Hotel (affiliate)</a>
+      </div>
+
+      <div class="mt-4">
+        <h3 class="font-semibold">Accessibility</h3>
+        <ul class="text-sm mt-2">
+          <li>Hotel provides step-free access and elevators; request accessible rooms at booking.</li>
+          <li>Business services available at the hotel for meetings and printing.</li>
+        </ul>
+      </div>
+
+      <div class="mt-4">
+        <h3 class="font-semibold">FAQs</h3>
+        <div id="faq-eros" class="mt-2 space-y-2 text-sm">
+          <div class="bg-gray-50 rounded"><button class="w-full text-left px-3 py-2 flex justify-between" aria-expanded="false">Which metro station is nearest to Eros Hotel Nehru Place?<span>Show</span></button><div class="px-3 py-2 hidden">Nehru Place Metro Station — short walk or auto to Eros Hotel and surrounding business district.</div></div>
+          <div class="bg-gray-50 rounded"><button class="w-full text-left px-3 py-2 flex justify-between" aria-expanded="false">Is parking available?<span>Show</span></button><div class="px-3 py-2 hidden">Yes — paid parking and valet services may be available; confirm with the hotel.</div></div>
+          <div class="bg-gray-50 rounded"><button class="w-full text-left px-3 py-2 flex justify-between" aria-expanded="false">Is the area business-friendly?<span>Show</span></button><div class="px-3 py-2 hidden">Yes — Nehru Place is a major IT and business hub with many offices and services.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="mt-6 text-sm text-gray-600">Verified via local mapping; last updated: 2025-11-29.</footer>
+  </main>
+
+  <script>
+    function estimateFare(mode, km){ km=Number(km)||0; if(mode==='walk') return '₹0'; if(mode==='auto'){var base=30,per=12; return '₹'+Math.max(base,Math.round(base+(km-1)*per));} return '₹30'; }
+    document.getElementById('calc-eros').addEventListener('click', function(){ var fare=estimateFare(document.getElementById('mode-eros').value, document.getElementById('distance-eros').value); document.getElementById('fareResult-eros').innerHTML='Estimated fare: <strong>'+fare+'</strong>'; });
+    document.querySelectorAll('#faq-eros > div').forEach(function(item){ var btn=item.querySelector('button'), panel=item.querySelector('div'); btn.addEventListener('click', function(){ var e=btn.getAttribute('aria-expanded')==='true'; btn.setAttribute('aria-expanded', String(!e)); btn.querySelector('span').textContent = e ? 'Show' : 'Hide'; panel.classList.toggle('hidden'); }); });
+  </script>
+</body>
+</html>

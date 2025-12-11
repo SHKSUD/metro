@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Greater Kailash Metro (GK) — Quick guide</title>
+  <meta name="description" content="Guide to Greater Kailash metro access for shopping and dining." />
+  <link rel="canonical" href="https://example.com/guides/gk-metro" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>:focus{outline:3px solid #2563eb;outline-offset:2px}.content-max{max-width:820px;margin:0 auto}</style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+  <main class="content-max px-4 py-6">
+    <header class="bg-white p-4 rounded shadow">
+      <h1 class="text-xl font-bold">Greater Kailash Metro (GK)</h1>
+      <p class="mt-2 text-lg font-semibold">GK area — shopping and dining hub; nearest metro access and local tips</p>
+      <p class="mt-1 text-sm text-gray-600">Local mapping estimate; last updated: 2025-12-01</p>
+    </header>
+
+    <section class="mt-4 bg-white p-4 rounded shadow">
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-sm">
+        <div class="bg-gray-50 p-2 rounded"><strong>Type</strong><div>Transportation hub</div></div>
+        <div class="bg-gray-50 p-2 rounded"><strong>Area</strong><div>Greater Kailash</div></div>
+        <div class="bg-gray-50 p-2 rounded"><strong>Focus</strong><div>Shopping, dining</div></div>
+        <div class="bg-gray-50 p-2 rounded"><strong>Visitor tip</strong><div>Use GK‑I/GK‑II local exits; parking limited on weekends</div></div>
+      </div>
+
+      <div class="mt-4">
+        <a class="text-indigo-600 underline" href="https://www.google.com/maps/search/Greater+Kailash+Market" target="_blank" rel="noopener noreferrer">Open Greater Kailash on Google Maps</a>
+      </div>
+
+      <div class="mt-4">
+        <h3 class="font-semibold">Local tips</h3>
+        <ol class="list-decimal list-inside text-sm mt-2">
+          <li>Use the nearest metro (Hauz Khas or Nehru Place) and take a short auto to GK markets.</li>
+          <li>Weekends are busy; consider weekday visits for relaxed shopping.</li>
+          <li>Many restaurants accept reservations—book ahead for popular spots.</li>
+        </ol>
+      </div>
+
+      <div class="mt-6 bg-white p-3 rounded border">
+        <h3 class="font-semibold">Fare estimator (example)</h3>
+        <div class="mt-2 flex gap-2 items-center">
+          <select id="mode-gk" class="border px-2 py-1 text-sm"><option value="auto">Auto</option><option value="cab">App Cab</option></select>
+          <input id="distance-gk" type="number" value="3.0" step="0.1" class="border px-2 py-1 w-24 text-sm" />
+          <button id="calc-gk" class="bg-indigo-600 text-white px-3 py-1 rounded text-sm">Estimate</button>
+        </div>
+        <p id="fareResult-gk" class="mt-2 text-sm">Estimated fare: <strong>₹120–₹260</strong></p>
+      </div>
+
+      <div class="mt-4">
+        <h3 class="font-semibold">Accessibility</h3>
+        <ul class="text-sm mt-2">
+          <li>Metro stations nearby have lifts; local streets may have steps and narrow sidewalks.</li>
+          <li>Use cabs for direct drop-offs to restaurants or malls for easier access.</li>
+        </ul>
+      </div>
+
+      <div class="mt-4">
+        <h3 class="font-semibold">FAQs</h3>
+        <div id="faq-gk" class="mt-2 space-y-2 text-sm">
+          <div class="bg-gray-50 rounded"><button class="w-full text-left px-3 py-2 flex justify-between" aria-expanded="false">Which metro is best for GK?<span>Show</span></button><div class="px-3 py-2 hidden">Hauz Khas or Nehru Place are commonly used; take an auto to GK markets.</div></div>
+          <div class="bg-gray-50 rounded"><button class="w-full text-left px-3 py-2 flex justify-between" aria-expanded="false">Are there good restaurants?<span>Show</span></button><div class="px-3 py-2 hidden">Yes — GK is known for a wide range of dining options from casual to upscale.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="mt-6 text-sm text-gray-600">Local mapping estimate; last updated: 2025-12-01.</footer>
+  </main>
+
+  <script>
+    function estimateFare(mode, km){ km=Number(km)||0; if(mode==='auto'){var base=50,per=13; return '₹'+Math.max(base,Math.round(base+Math.max(0,km-1)*per));} var baseC=100,perC=25; return '₹'+Math.max(baseC,Math.round(baseC+km*perC)); }
+    document.getElementById('calc-gk').addEventListener('click', function(){ var fare=estimateFare(document.getElementById('mode-gk').value, document.getElementById('distance-gk').value); document.getElementById('fareResult-gk').innerHTML='Estimated fare: <strong>'+fare+'</strong>'; });
+    document.querySelectorAll('#faq-gk > div').forEach(function(item){ var btn=item.querySelector('button'); var label=btn.querySelector('span'); var answer=btn.nextElementSibling; btn.addEventListener('click', function(){ var expanded=btn.getAttribute('aria-expanded')==='true'; btn.setAttribute('aria-expanded', String(!expanded)); label.textContent=expanded?'Show':'Hide'; answer.classList.toggle('hidden'); }); });
+  </script>
+</body>
+</html>

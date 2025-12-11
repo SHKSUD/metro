@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nearest Metro Station to Crowne Plaza Okhla — Quick guide</title>
+  <meta name="description" content="Nearest metro to Crowne Plaza Okhla with arrival cues, parking, shuttle and FAQs." />
+  <link rel="canonical" href="https://example.com/guides/crowne-plaza-okhla" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>.content-max{max-width:820px;margin:0 auto} :focus{outline:3px solid #2563eb;outline-offset:2px}</style>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"Which metro station is nearest to Crowne Plaza Okhla?","acceptedAnswer":{"@type":"Answer","text":"Okhla Bird Sanctuary / Jasola Vihar Shaheen Bagh area — short taxi or auto to Crowne Plaza Okhla."}},
+    {"@type":"Question","name":"Is parking available?","acceptedAnswer":{"@type":"Answer","text":"Yes — valet and paid parking available at the hotel."}},
+    {"@type":"Question","name":"Does the hotel offer shuttle service?","acceptedAnswer":{"@type":"Answer","text":"Some hotels provide shuttle services; confirm with Crowne Plaza on booking."}}
+  ]}
+  </script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+  <main class="content-max px-4 py-6">
+    <header class="bg-white p-4 rounded shadow">
+      <h1 class="text-xl font-bold">Nearest Metro Station to Crowne Plaza Okhla</h1>
+      <p class="mt-2 text-lg font-semibold">Nearest access: Jasola Vihar / Okhla area — short taxi or auto to the hotel; valet and parking available</p>
+      <p class="mt-1 text-sm text-gray-600">Verified via local mapping; last updated: 2025-11-29</p>
+    </header>
+
+    <section class="mt-4 bg-white p-4 rounded shadow">
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-sm">
+        <div class="bg-gray-50 p-2 rounded"><strong>Nearest metro</strong><div>Jasola Vihar / Okhla</div></div>
+        <div class="bg-gray-50 p-2 rounded"><strong>Valet</strong><div>Yes — valet & parking</div></div>
+        <div class="bg-gray-50 p-2 rounded"><strong>Arrival</strong><div>Short taxi/auto recommended</div></div>
+        <div class="bg-gray-50 p-2 rounded"><strong>Tip</strong><div>Confirm shuttle availability with hotel</div></div>
+      </div>
+
+      <div class="mt-4"><a class="text-indigo-600 underline" href="https://www.google.com/maps/dir/Jasola+Vihar+Metro+Station/Crowne+Plaza+Okhla" target="_blank" rel="noopener noreferrer">Open directions in Google Maps</a></div>
+
+      <div class="mt-4">
+        <h3 class="font-semibold">Arrival cues</h3>
+        <ol class="list-decimal list-inside text-sm mt-2">
+          <li>From the nearest metro, take a short taxi or auto to the hotel entrance; valet will assist with luggage.</li>
+          <li>Check with the hotel for shuttle or early check-in options if arriving with flights.</li>
+          <li>Use hotel concierge for local transport and meeting-room directions.</li>
+        </ol>
+      </div>
+
+      <div class="mt-6 bg-white p-3 rounded border">
+        <h3 class="font-semibold">Fare estimator</h3>
+        <div class="mt-2 flex gap-2 items-center">
+          <select id="mode-crowne" class="border px-2 py-1 text-sm"><option value="cab">App Cab</option><option value="auto">Auto</option></select>
+          <input id="distance-crowne" type="number" value="2.0" step="0.1" class="border px-2 py-1 w-24 text-sm" />
+          <button id="calc-crowne" class="bg-indigo-600 text-white px-3 py-1 rounded text-sm">Estimate</button>
+        </div>
+        <p id="fareResult-crowne" class="mt-2 text-sm">Estimated fare: <strong>₹80–₹160</strong></p>
+        <a href="#" data-affiliate-placeholder="hotel_aff" class="inline-block mt-2 bg-amber-500 text-white px-3 py-1 rounded text-sm">Book Crowne Plaza (affiliate)</a>
+      </div>
+
+      <div class="mt-4">
+        <h3 class="font-semibold">Accessibility</h3>
+        <ul class="text-sm mt-2">
+          <li>Hotel offers step-free access and elevators; request accessible rooms at booking.</li>
+          <li>Concierge can arrange mobility assistance and vehicle pick-up.</li>
+        </ul>
+      </div>
+
+      <div class="mt-4">
+        <h3 class="font-semibold">FAQs</h3>
+        <div id="faq-crowne" class="mt-2 space-y-2 text-sm">
+          <div class="bg-gray-50 rounded"><button class="w-full text-left px-3 py-2 flex justify-between" aria-expanded="false">Which metro station is nearest to Crowne Plaza Okhla?<span>Show</span></button><div class="px-3 py-2 hidden">Jasola Vihar / Okhla area — short taxi or auto to Crowne Plaza Okhla.</div></div>
+          <div class="bg-gray-50 rounded"><button class="w-full text-left px-3 py-2 flex justify-between" aria-expanded="false">Is parking available?<span>Show</span></button><div class="px-3 py-2 hidden">Yes — valet and paid parking available at the hotel.</div></div>
+          <div class="bg-gray-50 rounded"><button class="w-full text-left px-3 py-2 flex justify-between" aria-expanded="false">Does the hotel offer shuttle service?<span>Show</span></button><div class="px-3 py-2 hidden">Some hotels provide shuttle services; confirm with Crowne Plaza on booking.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="mt-6 text-sm text-gray-600">Verified via local mapping; last updated: 2025-11-29.</footer>
+  </main>
+
+  <script>
+    function estimateFare(mode, km){ km=Number(km)||0; if(mode==='auto'){var base=40,per=18; return '₹'+Math.max(base,Math.round(base+(km-1)*per));} var baseC=80,perC=25; return '₹'+Math.max(baseC,Math.round(baseC+km*perC)); }
+    document.getElementById('calc-crowne').addEventListener('click', function(){ var fare=estimateFare(document.getElementById('mode-crowne').value, document.getElementById('distance-crowne').value); document.getElementById('fareResult-crowne').innerHTML='Estimated fare: <strong>'+fare+'</strong>'; });
+    document.querySelectorAll('#faq-crowne > div').forEach(function(item){ var btn=item.querySelector('button'), panel=item.querySelector('div'); btn.addEventListener('click', function(){ var e=btn.getAttribute('aria-expanded')==='true'; btn.setAttribute('aria-expanded', String(!e)); btn.querySelector('span').textContent = e ? 'Show' : 'Hide'; panel.classList.toggle('hidden'); }); });
+  </script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nearest Metro Station to Park Hotel New Delhi — Quick guide</title>
+  <meta name="description" content="Nearest metro to Park Hotel (Connaught Place) with arrival cues, parking and FAQs." />
+  <link rel="canonical" href="https://example.com/guides/park-hotel-new-delhi" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>.content-max{max-width:820px;margin:0 auto} :focus{outline:3px solid #2563eb;outline-offset:2px}</style>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"Which metro station is nearest to Park Hotel New Delhi?","acceptedAnswer":{"@type":"Answer","text":"Rajiv Chowk / Barakhamba Road — short walk or auto to Park Hotel in Connaught Place."}},
+    {"@type":"Question","name":"Is parking available?","acceptedAnswer":{"@type":"Answer","text":"Limited parking in central areas; check with hotel for valet or nearby parking options."}},
+    {"@type":"Question","name":"Is the hotel centrally located?","acceptedAnswer":{"@type":"Answer","text":"Yes — located in Connaught Place with easy access to shopping, dining and offices."}}
+  ]}
+  </script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+  <main class="content-max px-4 py-6">
+    <header class="bg-white p-4 rounded shadow">
+      <h1 class="text-xl font-bold">Nearest Metro Station to Park Hotel New Delhi (Connaught Place)</h1>
+      <p class="mt-2 text-lg font-semibold">Nearest access: Rajiv Chowk / Barakhamba Road — short walk to Connaught Place; central location for shopping and offices</p>
+      <p class="mt-1 text-sm text-gray-600">Verified via local mapping; last updated: 2025-11-29</p>
+    </header>
+
+    <section class="mt-4 bg-white p-4 rounded shadow">
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-sm">
+        <div class="bg-gray-50 p-2 rounded"><strong>Nearest metro</strong><div>Rajiv Chowk / Barakhamba Road</div></div>
+        <div class="bg-gray-50 p-2 rounded"><strong>Location</strong><div>Connaught Place</div></div>
+        <div class="bg-gray-50 p-2 rounded"><strong>Walk time</strong><div>5–12 min</div></div>
+        <div class="bg-gray-50 p-2 rounded"><strong>Tip</strong><div>Expect busy streets during peak hours</div></div>
+      </div>
+
+      <div class="mt-4"><a class="text-indigo-600 underline" href="https://www.google.com/maps/dir/Rajiv+Chowk+Metro+Station/Park+Hotel+New+Delhi" target="_blank" rel="noopener noreferrer">Open directions in Google Maps</a></div>
+
+      <div class="mt-4">
+        <h3 class="font-semibold">Arrival cues</h3>
+        <ol class="list-decimal list-inside text-sm mt-2">
+          <li>From Rajiv Chowk, walk toward Connaught Place inner/outer circle to reach Park Hotel; follow local signage for hotel entrances.</li>
+          <li>Central area may have traffic restrictions — use drop-off points recommended by the hotel.</li>
+          <li>Concierge can assist with luggage and local recommendations.</li>
+        </ol>
+      </div>
+
+      <div class="mt-6 bg-white p-3 rounded border">
+        <h3 class="font-semibold">Fare estimator</h3>
+        <div class="mt-2 flex gap-2 items-center">
+          <select id="mode-park" class="border px-2 py-1 text-sm"><option value="walk">Walk</option><option value="auto">Auto</option></select>
+          <input id="distance-park" type="number" value="0.6" step="0.1" class="border px-2 py-1 w-24 text-sm" />
+          <button id="calc-park" class="bg-indigo-600 text-white px-3 py-1 rounded text-sm">Estimate</button>
+        </div>
+        <p id="fareResult-park" class="mt-2 text-sm">Estimated fare: <strong>₹0–₹40</strong></p>
+        <a href="#" data-affiliate-placeholder="hotel_aff" class="inline-block mt-2 bg-amber-500 text-white px-3 py-1 rounded text-sm">Book Park Hotel (affiliate)</a>
+      </div>
+
+      <div class="mt-4">
+        <h3 class="font-semibold">Accessibility</h3>
+        <ul class="text-sm mt-2">
+          <li>Central hotels provide step-free access and elevators; request accessible rooms at booking.</li>
+          <li>Some streets in Connaught Place have steps and uneven pavements — plan routes accordingly.</li>
+        </ul>
+      </div>
+
+      <div class="mt-4">
+        <h3 class="font-semibold">FAQs</h3>
+        <div id="faq-park" class="mt-2 space-y-2 text-sm">
+          <div class="bg-gray-50 rounded"><button class="w-full text-left px-3 py-2 flex justify-between" aria-expanded="false">Which metro station is nearest to Park Hotel New Delhi?<span>Show</span></button><div class="px-3 py-2 hidden">Rajiv Chowk / Barakhamba Road — short walk or auto to Park Hotel in Connaught Place.</div></div>
+          <div class="bg-gray-50 rounded"><button class="w-full text-left px-3 py-2 flex justify-between" aria-expanded="false">Is parking available?<span>Show</span></button><div class="px-3 py-2 hidden">Limited parking in central areas; check with hotel for valet or nearby parking options.</div></div>
+          <div class="bg-gray-50 rounded"><button class="w-full text-left px-3 py-2 flex justify-between" aria-expanded="false">Is the hotel centrally located?<span>Show</span></button><div class="px-3 py-2 hidden">Yes — located in Connaught Place with easy access to shopping, dining and offices.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="mt-6 text-sm text-gray-600">Verified via local mapping; last updated: 2025-11-29.</footer>
+  </main>
+
+  <script>
+    function estimateFare(mode, km){ km=Number(km)||0; if(mode==='walk') return '₹0'; if(mode==='auto'){var base=30,per=12; return '₹'+Math.max(base,Math.round(base+(km-1)*per));} return '₹30'; }
+    document.getElementById('calc-park').addEventListener('click', function(){ var fare=estimateFare(document.getElementById('mode-park').value, document.getElementById('distance-park').value); document.getElementById('fareResult-park').innerHTML='Estimated fare: <strong>'+fare+'</strong>'; });
+    document.querySelectorAll('#faq-park > div').forEach(function(item){ var btn=item.querySelector('button'), panel=item.querySelector('div'); btn.addEventListener('click', function(){ var e=btn.getAttribute('aria-expanded')==='true'; btn.setAttribute('aria-expanded', String(!e)); btn.querySelector('span').textContent = e ? 'Show' : 'Hide'; panel.classList.toggle('hidden'); }); });
+  </script>
+</body>
+</html>
